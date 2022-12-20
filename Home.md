@@ -1,3 +1,3 @@
 [Work1](https://github.com/mozi5269/alg111a/blob/main/work1.md)
 
-[Work2](https://github.com/mozi5269/co110a/blob/master/week2.md)
+[Work2](https://github.com/mozi5269/alg111a/blob/main/work2.md)
